@@ -16,10 +16,18 @@
                     "name_type": "no",
                     "examples": [
                         {
-                            "text": "Przed wyjściem sprawdziłam <w>listę</w> zakupów i dopisałam mleko."
+                            "text": "Przed wyjściem sprawdziłam <w>listę</w> zakupów i dopisałam mleko.",
+                            "target_lang_translations": {
+                                "en": "Before leaving, I checked the shopping <w>list</w> and added milk.",
+                                "zh": "出门前，我查看了购物<w>清单</w>，又加上了牛奶。"
+                            }
                         },
                         {
-                            "text": "Nasze nazwiska są już na <w>liście</w> uczestników kursu."
+                            "text": "Nasze nazwiska są już na <w>liście</w> uczestników kursu.",
+                            "target_lang_translations": {
+                                "en": "Our names are already on the course participants' <w>list</w>.",
+                                "zh": "我们的名字已经在课程参加者<w>名单</w>上了。"
+                            }
                         }
                     ],
                     "synonyms": [
@@ -30,7 +38,41 @@
                         "lista zakupów",
                         "lista gości",
                         "lista obecności"
-                    ]
+                    ],
+                    "target_lang_definitions": {
+                        "en": "an ordered written set of items, names, or data recorded one after another",
+                        "zh": "按顺序逐项写下的项目、名称或数据的清单或名单。"
+                    },
+                    "translations": {
+                        "en": [
+                            {
+                                "target_lang_word": "list",
+                                "target_lang_sense_clarification": "general everyday meaning: a written or mental set of items, names, or things in sequence"
+                            },
+                            {
+                                "target_lang_word": "roll",
+                                "target_lang_sense_clarification": "mainly for formal or official lists of names, such as a class roll or voter roll"
+                            },
+                            {
+                                "target_lang_word": "register",
+                                "target_lang_sense_clarification": "a formal official list or record, especially in institutions or administration"
+                            }
+                        ],
+                        "zh": [
+                            {
+                                "target_lang_word": "清单",
+                                "target_lang_sense_clarification": "指列出物品、事项等的单子，如购物清单。"
+                            },
+                            {
+                                "target_lang_word": "名单",
+                                "target_lang_sense_clarification": "指列出人名的表或单子，如参与者名单、来宾名单。"
+                            },
+                            {
+                                "target_lang_word": "列表",
+                                "target_lang_sense_clarification": "较通用，指按顺序排列的信息项目表。"
+                            }
+                        ]
+                    }
                 },
                 {
                     "sense_id": "204dbc7c-39b9-308f-b3f2-0ba9fc42f3b0",
@@ -41,16 +83,46 @@
                     "name_type": "no",
                     "examples": [
                         {
-                            "text": "Program zapisuje nowe liczby w <w>liście</w> i potem je sortuje."
+                            "text": "Program zapisuje nowe liczby w <w>liście</w> i potem je sortuje.",
+                            "target_lang_translations": {
+                                "en": "The program stores new numbers in a <w>list</w> and then sorts them.",
+                                "zh": "程序把新数字存入<w>列表</w>，然后再排序。"
+                            }
                         },
                         {
-                            "text": "W tym zadaniu <w>lista</w> przechowuje adresy wszystkich użytkowników."
+                            "text": "W tym zadaniu <w>lista</w> przechowuje adresy wszystkich użytkowników.",
+                            "target_lang_translations": {
+                                "en": "In this task, the <w>list</w> stores the addresses of all users.",
+                                "zh": "在这个任务中，<w>列表</w>存储所有用户的地址。"
+                            }
                         }
                     ],
                     "common_phrases": [
                         "lista połączona",
                         "lista jednokierunkowa"
-                    ]
+                    ],
+                    "target_lang_definitions": {
+                        "en": "a data structure in computer science used to store ordered elements",
+                        "zh": "计算机中的一种数据结构，用来按顺序存储多个元素。"
+                    },
+                    "translations": {
+                        "en": [
+                            {
+                                "target_lang_word": "list",
+                                "target_lang_sense_clarification": "the general computing term for an ordered collection of elements"
+                            },
+                            {
+                                "target_lang_word": "linked list",
+                                "target_lang_sense_clarification": "a specific kind of list data structure in which elements are connected by links or pointers"
+                            }
+                        ],
+                        "zh": [
+                            {
+                                "target_lang_word": "列表",
+                                "target_lang_sense_clarification": "编程和计算机里最常见的对应说法，指按顺序保存元素的数据结构。"
+                            }
+                        ]
+                    }
                 }
             ]
         }

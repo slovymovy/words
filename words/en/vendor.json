@@ -18,10 +18,16 @@
                     "name_type": "no",
                     "examples": [
                         {
-                            "text": "The street <w>vendor</w> sells fresh fruit every morning."
+                            "text": "The street <w>vendor</w> sells fresh fruit every morning.",
+                            "target_lang_translations": {
+                                "tr": "Sokak <w>satıcısı</w> her sabah taze meyve satar."
+                            }
                         },
                         {
-                            "text": "Our company is looking for a reliable <w>vendor</w> to supply office materials."
+                            "text": "Our company is looking for a reliable <w>vendor</w> to supply office materials.",
+                            "target_lang_translations": {
+                                "tr": "Şirketimiz ofis malzemeleri sağlamak için güvenilir bir <w>tedarikçi</w> arıyor."
+                            }
                         }
                     ],
                     "synonyms": [
@@ -39,7 +45,22 @@
                         "software vendor",
                         "food vendor",
                         "third-party vendor"
-                    ]
+                    ],
+                    "target_lang_definitions": {
+                        "tr": "Mal veya hizmet satan kişi veya şirket."
+                    },
+                    "translations": {
+                        "tr": [
+                            {
+                                "target_lang_word": "satıcı",
+                                "target_lang_sense_clarification": "mal satan kişi veya kuruluş"
+                            },
+                            {
+                                "target_lang_word": "tedarikçi",
+                                "target_lang_sense_clarification": "mal veya hizmet sağlayan firma"
+                            }
+                        ]
+                    }
                 },
                 {
                     "sense_id": "159e1daf-2adb-354e-bb70-b2c2af0f9d6f",
@@ -50,10 +71,16 @@
                     "name_type": "no",
                     "examples": [
                         {
-                            "text": "The snack <w>vendor</w> in the lobby is out of order."
+                            "text": "The snack <w>vendor</w> in the lobby is out of order.",
+                            "target_lang_translations": {
+                                "tr": "Lobideki atıştırmalık <w>otomatı</w> bozuk."
+                            }
                         },
                         {
-                            "text": "He put a coin into the <w>vendor</w> to get a cold soda."
+                            "text": "He put a coin into the <w>vendor</w> to get a cold soda.",
+                            "target_lang_translations": {
+                                "tr": "Soğuk bir gazoz almak için <w>otomat makinesine</w> bozuk para attı."
+                            }
                         }
                     ],
                     "common_phrases": [
@@ -65,7 +92,22 @@
                             "trait_type": "colloquial",
                             "comment": "short for vending machine"
                         }
-                    ]
+                    ],
+                    "target_lang_definitions": {
+                        "tr": "Para atıldığında ürün veren otomatik makine (otomat)."
+                    },
+                    "translations": {
+                        "tr": [
+                            {
+                                "target_lang_word": "otomat",
+                                "target_lang_sense_clarification": "yiyecek, içecek vb. satan otomatik makine"
+                            },
+                            {
+                                "target_lang_word": "satış makinesi",
+                                "target_lang_sense_clarification": "otomat makinesi"
+                            }
+                        ]
+                    }
                 }
             ]
         },
@@ -81,16 +123,37 @@
                     "name_type": "no",
                     "examples": [
                         {
-                            "text": "They decided to <w>vendor</w> the dependencies to prevent version conflicts."
+                            "text": "They decided to <w>vendor</w> the dependencies to prevent version conflicts.",
+                            "target_lang_translations": {
+                                "tr": "Sürüm çakışmalarını önlemek için bağımlılıkları doğrudan projeye <w>dahil etmeye</w> karar verdiler."
+                            }
                         },
                         {
-                            "text": "The developer <w>vendored</w> the external library into the main repository."
+                            "text": "The developer <w>vendored</w> the external library into the main repository.",
+                            "target_lang_translations": {
+                                "tr": "Geliştirici harici kütüphaneyi ana depoya <w>ekledi</w>."
+                            }
                         }
                     ],
                     "common_phrases": [
                         "vendor dependencies",
                         "vendor libraries"
-                    ]
+                    ],
+                    "target_lang_definitions": {
+                        "tr": "Yazılım geliştirmede, üçüncü taraf kütüphaneleri veya bağımlılıkları doğrudan projenin kaynak koduna dahil etmek."
+                    },
+                    "translations": {
+                        "tr": [
+                            {
+                                "target_lang_word": "dahil etmek",
+                                "target_lang_sense_clarification": "bağımlılıkları projeye gömmek"
+                            },
+                            {
+                                "target_lang_word": "kod tabanına eklemek",
+                                "target_lang_sense_clarification": "üçüncü taraf kütüphaneyi doğrudan kaynak koda entegre etmek"
+                            }
+                        ]
+                    }
                 }
             ]
         }
